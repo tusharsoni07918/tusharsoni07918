@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 Data Science Enthusiast | Pursuing B.Tech. in CS & Data Science from School of IT, RGPV | Currently focused on  stack development and statistical modeling.
 
 
