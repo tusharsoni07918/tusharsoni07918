@@ -5,7 +5,7 @@
 I'm a **B.Tech Computer Science & Data Science student** who enjoys building practical web applications, solving programming problems, and exploring modern technologies in **full-stack development, backend systems, and data science**.
 
 - 🔭 Currently building full-stack web applications
-- 🌱 Currently learning **Java, DSA & advanced backend development**
+- 🌱 Currently learning **Java, DSA & Backend Development**
 - 💻 Working with **JavaScript, React, Node.js, Express.js & MongoDB**
 - 🧠 Practicing **Data Structures & Algorithms**
 - 🚀 Interested in building scalable and real-world software
@@ -20,31 +20,31 @@ I'm a **B.Tech Computer Science & Data Science student** who enjoys building pra
 ### 💻 Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,python,cs,c" />
+  <img src="https://skillicons.dev/icons?i=java,js,python,cs,c" alt="Languages" />
 </p>
 
 ### 🎨 Frontend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vite" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vite" alt="Frontend Technologies" />
 </p>
 
 ### ⚙️ Backend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Technologies" />
 </p>
 
 ### 🗄️ Database
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" alt="Database Technologies" />
 </p>
 
 ### ☁️ Tools & Platforms
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vercel,netlify,aws" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vercel,netlify,aws" alt="Tools and Platforms" />
 </p>
 
 ---
@@ -55,7 +55,7 @@ I'm a **B.Tech Computer Science & Data Science student** who enjoys building pra
 
 A full-stack **MERN-based temple management platform** designed to improve the experience of pilgrims and help manage temple operations.
 
-#### ✨ Features
+**Features:**
 
 - 👤 User Authentication
 - 🛏️ Stay & Accommodation Discovery
@@ -66,8 +66,7 @@ A full-stack **MERN-based temple management platform** designed to improve the e
 - 💳 Payment Integration
 - ⚡ Real-time Queue Management
 
-**Tech Stack:**  
-`React` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `JWT` `Google Maps` `Socket.IO`
+**Tech:** React • Tailwind CSS • Node.js • Express.js • MongoDB • JWT • Google Maps • Socket.IO
 
 ---
 
@@ -75,7 +74,7 @@ A full-stack **MERN-based temple management platform** designed to improve the e
 
 A smart civic issue reporting platform that allows citizens to report problems such as potholes, garbage, broken streetlights, water leakage, and other civic issues.
 
-#### ✨ Key Features
+**Key Features:**
 
 - 📸 Report issues with images
 - 📍 Location-based reporting
@@ -84,8 +83,7 @@ A smart civic issue reporting platform that allows citizens to report problems s
 - ✅ Verify issue resolution
 - 👨‍💼 Admin Management
 
-**Tech Stack:**  
-`React` `JavaScript` `Node.js` `Express.js` `MongoDB`
+**Tech:** React • JavaScript • Node.js • Express.js • MongoDB
 
 ---
 
@@ -93,7 +91,7 @@ A smart civic issue reporting platform that allows citizens to report problems s
 
 An AI-powered platform concept designed to improve safety and emergency management during large public events.
 
-#### ✨ Key Features
+**Key Features:**
 
 - 👥 Crowd Monitoring
 - 🚨 Emergency Management
@@ -102,8 +100,7 @@ An AI-powered platform concept designed to improve safety and emergency manageme
 - 📊 Event Safety Dashboard
 - ⚡ Real-time Alerts
 
-**Use Cases:**  
-Religious Gatherings • Concerts • Sports Events • Festivals • Large Public Events
+**Use Cases:** Religious Gatherings • Concerts • Sports Events • Festivals • Large Public Events
 
 ---
 
@@ -111,7 +108,7 @@ Religious Gatherings • Concerts • Sports Events • Festivals • Large Publ
 
 A travel-focused application developed as part of a **Smart India Hackathon Internal Hackathon**.
 
-#### ✨ Focus
+**Focus:**
 
 - 📍 Travel Planning
 - 🗺️ Location Discovery
@@ -142,29 +139,52 @@ Full Stack Development
 ├── Tailwind CSS
 └── MERN Stack
 
+Data Science
+├── Python
+├── Pandas
+├── NumPy
+├── Data Mining
+└── Data Warehousing
+```
 
-🏆 Certifications & Achievements
-🎓 NPTEL – Programming in Java — Elite, 96%
-🐍 NPTEL – Python for Data Science — IIT Madras
-💻 Completed JavaScript Full Course
-🏗️ Smart India Hackathon — Internal Hackathon
-🚀 Participated in multiple Hackathons & Developer Events
-🌐 HackInMotion / RICR Hackathon
-⛓️ Participated in Web3 & Blockchain Events
-☁️ Exploring modern Cloud & Deployment Technologies
-💼 Experience
-Frontend Developer Intern — DecodeLabs
+---
+
+## 🏆 Certifications & Achievements
+
+- 🎓 **NPTEL – Programming in Java** — Elite, 96%
+- 🐍 **NPTEL – Python for Data Science** — IIT Madras
+- 💻 Completed **JavaScript Full Course**
+- 🏗️ **Smart India Hackathon — Internal Hackathon**
+- 🚀 Participated in multiple **Hackathons & Developer Events**
+- 🌐 **HackInMotion / RICR Hackathon**
+- ⛓️ Participated in **Web3 & Blockchain Events**
+- ☁️ Exploring modern **Cloud & Deployment Technologies**
+
+---
+
+## 💼 Experience
+
+### Frontend Developer Intern — DecodeLabs
 
 Worked on frontend development and gained practical experience in building modern web interfaces and web applications.
 
-Technologies:
-HTML CSS JavaScript React
+**Technologies:** HTML • CSS • JavaScript • React
+
+---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tusharsoni07918&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="Tushar's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharsoni07918&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=tusharsoni07918&show_icons=true&theme=tokyonight&hide_border=true"
+    height="170"
+    alt="Tushar's GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharsoni07918&layout=compact&theme=tokyonight&hide_border=true"
+    height="170"
+    alt="Top Languages"
+  />
 </p>
 
 ---
@@ -172,7 +192,10 @@ HTML CSS JavaScript React
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=tusharsoni07918&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+  <img
+    src="https://streak-stats.demolab.com?user=tusharsoni07918&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
 </p>
 
 ---
@@ -180,7 +203,10 @@ HTML CSS JavaScript React
 ## 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=tusharsoni07918&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" alt="GitHub Trophies" />
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=tusharsoni07918&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10"
+    alt="GitHub Trophies"
+  />
 </p>
 
 ---
@@ -188,7 +214,10 @@ HTML CSS JavaScript React
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tusharsoni07918&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=tusharsoni07918&theme=tokyo-night&hide_border=true"
+    alt="GitHub Contribution Graph"
+  />
 </p>
 
 ---
@@ -202,7 +231,7 @@ HTML CSS JavaScript React
 - 🤖 Explore AI/ML integration with web applications
 - 🏆 Participate in more hackathons
 - 💼 Prepare for Software Engineering Internships & Placements
-- 🎓 Prepare for **GATE 2028**
+
 
 ---
 
