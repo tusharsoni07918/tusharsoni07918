@@ -160,23 +160,78 @@ Worked on frontend development and gained practical experience in building moder
 Technologies:
 HTML CSS JavaScript React
 
-📊 GitHub Statistics
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=tusharsoni07918&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="Tushar's GitHub Stats" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharsoni07918&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" /> </p>
-🔥 Contribution Streak
-<p align="center"> <img src="https://streak-stats.demolab.com?user=tusharsoni07918&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" /> </p>
-🏆 GitHub Achievements
-<p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=tusharsoni07918&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" alt="GitHub Trophies" /> </p>
-📈 Contribution Graph
-<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=tusharsoni07918&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph" /> </p>
-🎯 2026–2028 Goals
-🚀 Become a strong Full Stack Developer
-🧠 Master Java + DSA
-⚙️ Build scalable backend systems
-☁️ Improve Cloud & DevOps skills
-🤖 Explore AI/ML integration with web applications
-🏆 Participate in more hackathons
-💼 Prepare for Software Engineering Internships & Placements
-🎓 Prepare for GATE 2028
-🤝 Connect With Me
-<p align="center"> <a href="https://github.com/tusharsoni07918"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> </a> <a href="https://www.linkedin.com/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> </p>
-<p align="center"> <i>⭐ Thanks for visiting my profile!</i> </p> <p align="center"> <b>Keep Learning • Keep Building • Keep Growing 🚀</b> </p> ```
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tusharsoni07918&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="Tushar's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharsoni07918&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=tusharsoni07918&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=tusharsoni07918&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" alt="GitHub Trophies" />
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tusharsoni07918&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph" />
+</p>
+
+---
+
+## 🎯 2026–2028 Goals
+
+- 🚀 Become a strong **Full Stack Developer**
+- 🧠 Master **Java + DSA**
+- ⚙️ Build scalable backend systems
+- ☁️ Improve Cloud & DevOps skills
+- 🤖 Explore AI/ML integration with web applications
+- 🏆 Participate in more hackathons
+- 💼 Prepare for Software Engineering Internships & Placements
+- 🎓 Prepare for **GATE 2028**
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/tusharsoni07918">
+  <img
+    src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
+    alt="GitHub"
+  />
+</a>
+
+<a href="https://www.linkedin.com/">
+  <img
+    src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+    alt="LinkedIn"
+  />
+</a>
+
+</p>
+
+---
+
+<p align="center">
+  <i>⭐ Thanks for visiting my profile!</i>
+</p>
+
+<p align="center">
+  <b>Keep Learning • Keep Building • Keep Growing 🚀</b>
+</p>
